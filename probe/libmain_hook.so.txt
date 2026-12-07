@@ -1,0 +1,5 @@
+=== libmain_hook.so ===
+android_dlopen_ext
+android_load_sphal_library
+0x00004750    1 16           sym.imp.hook_android_dlopen_ext
+0x00004760    1 16           sym.imp.hook_android_load_sphal_library

@@ -1,0 +1,48 @@
+=== libhook_impl.so ===
+_ZNKSt10bad_typeid4whatEv
+_ZNKSt11logic_error4whatEv
+_ZNKSt13bad_exception4whatEv
+_ZNKSt13runtime_error4whatEv
+_ZNKSt20bad_array_new_length4whatEv
+_ZNKSt8bad_cast4whatEv
+_ZNKSt9bad_alloc4whatEv
+_ZNKSt9exception4whatEv
+_ZNSt10bad_typeidC1Ev
+_ZNSt10bad_typeidC2Ev
+_ZNSt10bad_typeidD0Ev
+_ZNSt10bad_typeidD1Ev
+_ZNSt10bad_typeidD2Ev
+_ZNSt11logic_errorC1EPKc
+_ZNSt11logic_errorC1ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+_ZNSt11logic_errorC1ERKS_
+_ZNSt11logic_errorC2EPKc
+_ZNSt11logic_errorC2ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+_ZNSt11logic_errorC2ERKS_
+_ZNSt11logic_errorD0Ev
+_ZNSt11logic_errorD1Ev
+_ZNSt11logic_errorD2Ev
+_ZNSt11logic_erroraSERKS_
+_ZNSt11range_errorD0Ev
+_ZNSt11range_errorD1Ev
+_ZNSt11range_errorD2Ev
+_ZNSt12domain_errorD0Ev
+_ZNSt12domain_errorD1Ev
+_ZNSt12domain_errorD2Ev
+_ZNSt12length_errorD0Ev
+_ZNSt12length_errorD1Ev
+_ZNSt12length_errorD2Ev
+_ZNSt12out_of_rangeD0Ev
+_ZNSt12out_of_rangeD1Ev
+_ZNSt12out_of_rangeD2Ev
+_ZNSt13bad_exceptionD0Ev
+_ZNSt13bad_exceptionD1Ev
+_ZNSt13bad_exceptionD2Ev
+_ZNSt13runtime_errorC1EPKc
+_ZNSt13runtime_errorC1ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+0x00018fb0    1 12           sym.init_hook_param
+0x00018fd8   35 1084         sym.hook_android_dlopen_ext
+0x0001945c    7 212          sym.hook_android_load_sphal_library
+0x00019530   22 624          sym.hook_fopen
+0x000197a0    7 116          sym.hook_gsl_memory_alloc_pure_64
+0x00019814   13 324          sym.hook_gsl_memory_free_pure
+0x0001ac74    1 48           method.std::domain_error._domain_error

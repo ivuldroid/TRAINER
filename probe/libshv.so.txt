@@ -1,0 +1,22 @@
+=== libshv.so ===
+JNI_OnLoad
+Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvEngineReady
+Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvLog
+Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvOnlineLocked
+Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvPlayerId
+Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvQueue
+Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvReply
+Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvTick
+Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvTickCount
+shvJniLoad
+shvJniRegister
+0x0001be0c    1 28           sym.shvJniLoad
+0x0001be28    8 288          sym.shvJniRegister
+0x0001c154   29 5188 -> 740  sym.Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvTick
+0x0001c158    3 120          sym.Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvReply
+0x0001c1d0    4 148          sym.Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvQueue
+0x0001c264    4 128          sym.Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvLog
+0x0001c2e4   12 26212 -> 200  sym.Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvPlayerId
+0x0001c2e8    1 24           sym.Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvOnlineLocked
+0x0001c300    1 48           sym.Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvEngineReady
+0x0001c330    1 48           sym.Java_com_thegwchr_fuzzy_GTAVNativeActivity_shvTickCount

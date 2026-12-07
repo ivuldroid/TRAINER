@@ -1,0 +1,53 @@
+BOARD ped=14338 veh=16386 seat=0 try=1 maxp=1
+SW stage=1 rev=0 try=0 bgveh=1 meveh=1 s-1=2 s0=14338
+SW stage=2 rev=0 try=0 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=1 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=2 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=3 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=4 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=5 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=6 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=7 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=3 rev=0 try=0 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=3 rev=0 try=1 bgveh=1 meveh=1 s-1=14338 s0=0
+SW stage=4 rev=0 try=0 bgveh=1 meveh=1 s-1=14338 s0=0
+SW stage=4 rev=0 try=1 bgveh=1 meveh=1 s-1=14338 s0=2
+mode=2 veh=16386 cls=6 bgcount=1 cur=14338 me=2 bg=14338 drv=14338 s-1=14338 s0=2 s1=0
+STOP drv=14338 veh=16386 me=2 s-1=14338 spd=24.5 ramp=1 tmp=1 fwd=1
+BOARD ped=14338 veh=105218 seat=0 try=1 maxp=1
+SW stage=1 rev=0 try=0 bgveh=1 meveh=1 s-1=2 s0=14338
+SW stage=2 rev=0 try=0 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=1 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=2 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=3 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=4 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=5 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=6 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=7 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=3 rev=0 try=0 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=3 rev=0 try=1 bgveh=1 meveh=1 s-1=14338 s0=0
+SW stage=4 rev=0 try=0 bgveh=1 meveh=1 s-1=14338 s0=0
+SW stage=4 rev=0 try=1 bgveh=1 meveh=1 s-1=14338 s0=2
+mode=2 veh=105218 cls=8 bgcount=1 cur=0 me=2 bg=14338 drv=14338 s-1=14338 s0=2 s1=0
+STOP drv=14338 veh=105218 me=2 s-1=14338 spd=33.8 ramp=1 tmp=1 fwd=1
+BOARD ped=14338 veh=129794 seat=0 try=1 maxp=3
+SW stage=1 rev=0 try=0 bgveh=1 meveh=1 s-1=2 s0=14338
+SW stage=2 rev=0 try=0 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=1 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=2 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=3 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=4 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=5 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=6 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=2 rev=0 try=7 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=3 rev=0 try=0 bgveh=1 meveh=1 s-1=0 s0=0
+SW stage=3 rev=0 try=1 bgveh=1 meveh=1 s-1=14338 s0=0
+SW stage=4 rev=0 try=0 bgveh=1 meveh=1 s-1=14338 s0=0
+SW stage=4 rev=0 try=1 bgveh=1 meveh=1 s-1=14338 s0=2
+mode=2 veh=129794 cls=0 bgcount=1 cur=14338 me=2 bg=14338 drv=14338 s-1=14338 s0=2 s1=0
+mode=1 veh=129794 cls=0 bgcount=1 cur=14338 me=2 bg=14338 drv=14338 s-1=14338 s0=2 s1=0
+STOP drv=14338 veh=129794 me=2 s-1=14338 spd=11.9 ramp=1 tmp=1 fwd=1
+mode=1 veh=129794 cls=0 bgcount=1 cur=0 me=2 bg=14338 drv=14338 s-1=14338 s0=2 s1=0
+STOP drv=14338 veh=129794 me=2 s-1=14338 spd=10.5 ramp=1 tmp=1 fwd=1
+mode=1 veh=129794 cls=0 bgcount=0 cur=14338 me=2 bg=0 drv=14338 s-1=14338 s0=2 s1=0
+STOP drv=14338 veh=129794 me=2 s-1=14338 spd=14.8 ramp=1 tmp=1 fwd=1
